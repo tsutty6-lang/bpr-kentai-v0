@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "ひとこと日記",
+    "slug": "hitokoto-diary",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "hitokoto",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.hitokoto" },
+    "android": { "package": "com.example.hitokoto" }
+  }
+}
